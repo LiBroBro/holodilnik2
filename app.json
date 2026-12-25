@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Что в холодильнике?",
+    "slug": "chto-v-kholodilnike",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#E1F2CE",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "package": "ru.kudrasov.fridge",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#E1F2CE"
+      },
+      "permissions": [],
+      "allowBackup": false
+    },
+    "ios": {
+      "bundleIdentifier": "ru.kudrasov.fridge",
+      "supportsTablet": false
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
