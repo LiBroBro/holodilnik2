@@ -1,8 +1,14 @@
 node_modules/
 .expo/
+.expo-shared/
+android/
+ios/
 dist/
 web-build/
+_trash/
 *.log
-.env.local
+*.orig
 .DS_Store
-App.working.js
+.env.local
+.env*.local
+build-log.txt
